@@ -26,12 +26,12 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "C. Saia Anjana Reddy — Aspiring Full Stack Developer",
+        content: "C. Saia Anjana Reddy — Aspiring Full Stack Developer & Software Engineer",
       },
       {
         property: "og:description",
         content:
-          "Aspiring Full Stack Developer & Software Engineer. Explore projects, skills, and get in touch.",
+          "Portfolio of C. Saia Anjana Reddy — B.Tech CSE student building innovative software through clean code, creativity, and continuous learning.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/" },

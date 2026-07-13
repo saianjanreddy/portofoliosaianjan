@@ -77,16 +77,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "C. Saia Anjana Reddy — Portfolio" },
+      { title: "C. Saia Anjana Reddy — Aspiring Full Stack Developer & Software Engineer" },
       {
         name: "description",
         content:
-          "Portfolio of C. Saia Anjana Reddy — B.Tech CSE student and aspiring Full Stack Developer & Software Engineer.",
+          "Portfolio of C. Saia Anjana Reddy — B.Tech CSE student building innovative software through clean code, creativity, and continuous learning.",
       },
       { name: "author", content: "C. Saia Anjana Reddy" },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "C. Saia Anjana Reddy" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "C. Saia Anjana Reddy — Aspiring Full Stack Developer & Software Engineer" },
+      { name: "twitter:title", content: "C. Saia Anjana Reddy — Aspiring Full Stack Developer & Software Engineer" },
+      { property: "og:description", content: "Portfolio of C. Saia Anjana Reddy — B.Tech CSE student building innovative software through clean code, creativity, and continuous learning." },
+      { name: "twitter:description", content: "Portfolio of C. Saia Anjana Reddy — B.Tech CSE student building innovative software through clean code, creativity, and continuous learning." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/abb65b67-cc64-4779-a6e6-c35be1c3fc95" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/attachments/og-images/abb65b67-cc64-4779-a6e6-c35be1c3fc95" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
