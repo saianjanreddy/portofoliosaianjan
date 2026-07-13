@@ -5,7 +5,7 @@ const items = [
   { id: "about", label: "About" },
   { id: "education", label: "Education" },
   { id: "skills", label: "Skills" },
-  { id: "projects", label: "Projects" },
+  
   { id: "certifications", label: "Certs" },
   { id: "achievements", label: "Awards" },
   { id: "resume", label: "Resume" },
