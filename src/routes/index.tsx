@@ -50,7 +50,7 @@ function Index() {
         <About />
         <Education />
         <Skills />
-        <Projects />
+        
         <Certifications />
         <Achievements />
         <Resume />
